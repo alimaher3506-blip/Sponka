@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">Penna</string>
+    <string name="floating_toolbar_drag">Sposta la barra degli strumenti mobile</string>
+    <string name="floating_toolbar_collapse">Comprimi la barra degli strumenti mobile</string>
+    <string name="floating_toolbar_expand">Espandi la barra degli strumenti mobile</string>
+    <string name="floating_toolbar_color_picker">Scegli un colore personalizzato per l’inchiostro</string>
     <string name="tool_dashed">Tratteggio</string>
     <string name="tool_calligraphy">Calligrafia</string>
     <string name="tool_speed">Velocità</string>

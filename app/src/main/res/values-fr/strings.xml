@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">Stylo</string>
+    <string name="floating_toolbar_drag">Déplacer la barre d’outils flottante</string>
+    <string name="floating_toolbar_collapse">Réduire la barre d’outils flottante</string>
+    <string name="floating_toolbar_expand">Développer la barre d’outils flottante</string>
+    <string name="floating_toolbar_color_picker">Choisir une couleur d’encre personnalisée</string>
     <string name="tool_dashed">Pointillé</string>
     <string name="tool_calligraphy">Calligraphie</string>
     <string name="tool_speed">Vitesse</string>

@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">Pero</string>
+    <string name="floating_toolbar_drag">Přesunout plovoucí panel nástrojů</string>
+    <string name="floating_toolbar_collapse">Sbalit plovoucí panel nástrojů</string>
+    <string name="floating_toolbar_expand">Rozbalit plovoucí panel nástrojů</string>
+    <string name="floating_toolbar_color_picker">Vybrat vlastní barvu inkoustu</string>
     <string name="tool_dashed">Přerušovaná</string>
     <string name="tool_calligraphy">Kaligrafie</string>
     <string name="tool_speed">Rychlost</string>

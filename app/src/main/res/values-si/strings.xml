@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">පෑන</string>
+    <string name="floating_toolbar_drag">පාවෙන මෙවලම් තීරුව ගෙන යන්න</string>
+    <string name="floating_toolbar_collapse">පාවෙන මෙවලම් තීරුව හකුළන්න</string>
+    <string name="floating_toolbar_expand">පාවෙන මෙවලම් තීරුව දිගහරින්න</string>
+    <string name="floating_toolbar_color_picker">අභිරුචි තීන්ත වර්ණයක් තෝරන්න</string>
     <string name="tool_dashed">ඉරි කඩ</string>
     <string name="tool_calligraphy">අලංකාර ලේඛනය</string>
     <string name="tool_speed">වේගය</string>

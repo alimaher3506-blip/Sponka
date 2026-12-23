@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">Stift</string>
+    <string name="floating_toolbar_drag">Schwebende Werkzeugleiste verschieben</string>
+    <string name="floating_toolbar_collapse">Schwebende Werkzeugleiste einklappen</string>
+    <string name="floating_toolbar_expand">Schwebende Werkzeugleiste ausklappen</string>
+    <string name="floating_toolbar_color_picker">Benutzerdefinierte Tintenfarbe wählen</string>
     <string name="tool_dashed">Gestrichelt</string>
     <string name="tool_calligraphy">Kalligrafie</string>
     <string name="tool_speed">Tempo</string>

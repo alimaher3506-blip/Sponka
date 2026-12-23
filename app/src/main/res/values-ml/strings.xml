@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">പേന</string>
+    <string name="floating_toolbar_drag">ഫ്ലോട്ടിംഗ് ടൂൾബാർ നീക്കുക</string>
+    <string name="floating_toolbar_collapse">ഫ്ലോട്ടിംഗ് ടൂൾബാർ ചുരുക്കുക</string>
+    <string name="floating_toolbar_expand">ഫ്ലോട്ടിംഗ് ടൂൾബാർ വികസിപ്പിക്കുക</string>
+    <string name="floating_toolbar_color_picker">ഇഷ്ടാനുസൃത മഷിനിറം തിരഞ്ഞെടുക്കുക</string>
     <string name="tool_dashed">ഡാഷ്</string>
     <string name="tool_calligraphy">കാലിഗ്രഫി</string>
     <string name="tool_speed">വേഗത</string>

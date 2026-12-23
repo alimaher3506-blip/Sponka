@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">Pluma</string>
+    <string name="floating_toolbar_drag">Mover la barra de herramientas flotante</string>
+    <string name="floating_toolbar_collapse">Contraer la barra de herramientas flotante</string>
+    <string name="floating_toolbar_expand">Expandir la barra de herramientas flotante</string>
+    <string name="floating_toolbar_color_picker">Elegir un color de tinta personalizado</string>
     <string name="tool_dashed">Discontinuo</string>
     <string name="tool_calligraphy">Caligrafía</string>
     <string name="tool_speed">Velocidad</string>

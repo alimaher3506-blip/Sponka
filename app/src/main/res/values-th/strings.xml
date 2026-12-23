@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">ปากกา</string>
+    <string name="floating_toolbar_drag">ย้ายแถบเครื่องมือแบบลอย</string>
+    <string name="floating_toolbar_collapse">ย่อแถบเครื่องมือแบบลอย</string>
+    <string name="floating_toolbar_expand">ขยายแถบเครื่องมือแบบลอย</string>
+    <string name="floating_toolbar_color_picker">เลือกสีหมึกที่กำหนดเอง</string>
     <string name="tool_dashed">เส้นประ</string>
     <string name="tool_calligraphy">คัดลายมือ</string>
     <string name="tool_speed">ความเร็ว</string>

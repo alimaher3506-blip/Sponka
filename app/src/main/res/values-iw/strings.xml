@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">עט</string>
+    <string name="floating_toolbar_drag">הזזת סרגל הכלים הצף</string>
+    <string name="floating_toolbar_collapse">כיווץ סרגל הכלים הצף</string>
+    <string name="floating_toolbar_expand">הרחבת סרגל הכלים הצף</string>
+    <string name="floating_toolbar_color_picker">בחירת צבע דיו מותאם אישית</string>
     <string name="tool_dashed">מקווקו</string>
     <string name="tool_calligraphy">קליגרפיה</string>
     <string name="tool_speed">מהירות</string>

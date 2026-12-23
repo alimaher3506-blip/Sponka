@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">Kalem</string>
+    <string name="floating_toolbar_drag">Yüzen araç çubuğunu taşı</string>
+    <string name="floating_toolbar_collapse">Yüzen araç çubuğunu daralt</string>
+    <string name="floating_toolbar_expand">Yüzen araç çubuğunu genişlet</string>
+    <string name="floating_toolbar_color_picker">Özel bir mürekkep rengi seç</string>
     <string name="tool_dashed">Kesikli</string>
     <string name="tool_calligraphy">Kaligrafi</string>
     <string name="tool_speed">Dinamik</string>

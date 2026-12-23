@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">펜</string>
+    <string name="floating_toolbar_drag">플로팅 도구 모음 이동</string>
+    <string name="floating_toolbar_collapse">플로팅 도구 모음 접기</string>
+    <string name="floating_toolbar_expand">플로팅 도구 모음 펼치기</string>
+    <string name="floating_toolbar_color_picker">사용자 지정 잉크 색상 선택</string>
     <string name="tool_dashed">점선</string>
     <string name="tool_calligraphy">캘리그래피</string>
     <string name="tool_speed">속도</string>

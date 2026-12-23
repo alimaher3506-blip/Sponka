@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">钢笔</string>
+    <string name="floating_toolbar_drag">移动浮动工具栏</string>
+    <string name="floating_toolbar_collapse">收起浮动工具栏</string>
+    <string name="floating_toolbar_expand">展开浮动工具栏</string>
+    <string name="floating_toolbar_color_picker">选择自定义墨水颜色</string>
     <string name="tool_dashed">虚线笔</string>
     <string name="tool_calligraphy">书法笔</string>
     <string name="tool_speed">速度笔</string>

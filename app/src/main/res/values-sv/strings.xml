@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">Penna</string>
+    <string name="floating_toolbar_drag">Flytta det flytande verktygsfältet</string>
+    <string name="floating_toolbar_collapse">Fäll ihop det flytande verktygsfältet</string>
+    <string name="floating_toolbar_expand">Fäll ut det flytande verktygsfältet</string>
+    <string name="floating_toolbar_color_picker">Välj en anpassad bläckfärg</string>
     <string name="tool_dashed">Streckad</string>
     <string name="tool_calligraphy">Kalligrafi</string>
     <string name="tool_speed">Hastighet</string>

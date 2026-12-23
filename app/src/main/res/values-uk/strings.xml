@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">Ручка</string>
+    <string name="floating_toolbar_drag">Перемістити плаваючу панель інструментів</string>
+    <string name="floating_toolbar_collapse">Згорнути плаваючу панель інструментів</string>
+    <string name="floating_toolbar_expand">Розгорнути плаваючу панель інструментів</string>
+    <string name="floating_toolbar_color_picker">Вибрати власний колір чорнила</string>
     <string name="tool_dashed">Пунктир</string>
     <string name="tool_calligraphy">Каліграфія</string>
     <string name="tool_speed">Швидкість</string>

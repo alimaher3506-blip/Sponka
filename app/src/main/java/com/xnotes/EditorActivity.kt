@@ -2281,6 +2281,7 @@ private fun EditorPane(
                             com.xnotes.ui.TextEditorOverlay(canvas, field)
                         }
                         floatingBar()
+                        com.xnotes.ui.FloatingInkToolbar(canvas, Modifier.fillMaxSize())
                         com.xnotes.ui.SelectionMenu(
                             canvas,
                             layout = editor.selectionBarLayout,

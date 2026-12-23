@@ -3,6 +3,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">قلم</string>
+    <string name="floating_toolbar_drag">تحريك شريط الأدوات العائم</string>
+    <string name="floating_toolbar_collapse">طيّ شريط الأدوات العائم</string>
+    <string name="floating_toolbar_expand">توسيع شريط الأدوات العائم</string>
+    <string name="floating_toolbar_color_picker">اختيار لون حبر مخصص</string>
     <string name="tool_dashed">متقطع</string>
     <string name="tool_calligraphy">خط فني</string>
     <string name="tool_speed">السرعة</string>

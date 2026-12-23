@@ -4,6 +4,10 @@
 
     <!-- Tools and toolbar items -->
     <string name="tool_pen">Pen</string>
+    <string name="floating_toolbar_drag">Move floating toolbar</string>
+    <string name="floating_toolbar_collapse">Collapse floating toolbar</string>
+    <string name="floating_toolbar_expand">Expand floating toolbar</string>
+    <string name="floating_toolbar_color_picker">Choose a custom ink colour</string>
     <string name="tool_dashed">Dashed</string>
     <string name="tool_calligraphy">Calligraphy</string>
     <string name="tool_speed">Speed</string>
